@@ -1,0 +1,96 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #C9A84C;
+  --color-gold-dark: #8B6A1A;
+  --color-gold-light: #F5EDD6;
+  --color-gold-pale: #FDF9F0;
+  --color-rose: #C8757A;
+  --color-rose-light: #F5E0E1;
+  --color-rose-pale: #FDF4F4;
+  --color-sage: #7A9E7E;
+  --color-sage-light: #E0EDDF;
+  --color-sage-pale: #F2F7F2;
+  --color-cream: #FAF6F0;
+  --color-ink: #1A1118;
+  --color-ink-mid: #4A3A44;
+  --color-ink-soft: #9A8A90;
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "DM Sans", sans-serif;
+}
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #1A1118;
+  background: #FAF6F0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #FAF6F0;
+}
+
+button, a { -webkit-tap-highlight-color: transparent; }
+
+::selection {
+  background: #F5EDD6;
+  color: #1A1118;
+}
+
+.container-site {
+  width: min(1180px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.section-pad {
+  padding-block: 5rem;
+}
+
+.serif {
+  font-family: "Playfair Display", serif;
+}
+
+.gold-gradient {
+  background:
+    radial-gradient(circle at 75% 30%, rgba(201,168,76,.18), transparent 28%),
+    linear-gradient(135deg, #1A1118 0%, #24171f 100%);
+}
+
+.hero-pattern {
+  background-image:
+    linear-gradient(45deg, rgba(201,168,76,.035) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(201,168,76,.035) 25%, transparent 25%);
+  background-size: 42px 42px;
+}
+
+.image-placeholder {
+  background:
+    radial-gradient(circle at 30% 25%, rgba(200,117,122,.3), transparent 30%),
+    linear-gradient(135deg, #F5EDD6, #F5E0E1);
+}
+
+.prose-pg {
+  color: #4A3A44;
+  line-height: 1.85;
+}
+.prose-pg h2, .prose-pg h3 {
+  font-family: "Playfair Display", serif;
+  color: #1A1118;
+  margin-top: 2rem;
+  margin-bottom: .75rem;
+}
+.prose-pg p { margin: 1rem 0; }
+.prose-pg ul { list-style: disc; padding-left: 1.4rem; }
+.prose-pg strong { color: #1A1118; }
+
+@keyframes floatSoft {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+.float-soft { animation: floatSoft 4s ease-in-out infinite; }

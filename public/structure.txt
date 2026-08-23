@@ -1,0 +1,54 @@
+public/
+│
+├── images/
+│   │
+│   ├── hero/
+│   │   ├── hero-nail-art.jpg
+│   │   └── artist-hero.jpg
+│   │
+│   ├── artist/
+│   │   ├── abhinaya.jpg
+│   │   └── studio.jpg
+│   │
+│   ├── gallery/
+│   │   ├── featured.jpg
+│   │   ├── bridal.jpg
+│   │   ├── floral.jpg
+│   │   ├── minimal.jpg
+│   │   ├── ombre.jpg
+│   │   ├── seasonal.jpg
+│   │   ├── nail-art-01.jpg
+│   │   ├── nail-art-02.jpg
+│   │   ├── nail-art-03.jpg
+│   │   ├── nail-art-04.jpg
+│   │   ├── nail-art-05.jpg
+│   │   └── nail-art-06.jpg
+│   │
+│   ├── achievements/
+│   │   ├── nailathon.jpg
+│   │   ├── nailathon-01.jpg
+│   │   ├── nailathon-02.jpg
+│   │   ├── certificate-1.jpg
+│   │   ├── certificate-2.jpg
+│   │   ├── certificate-3.jpg
+│   │   ├── workshop.jpg
+│   │   └── achievement-01.jpg
+│   │
+│   ├── products/
+│   │   ├── vanity-kit.jpg
+│   │   ├── beginner-kit.jpg
+│   │   ├── bridal-kit.jpg
+│   │   ├── nail-care-kit.jpg
+│   │   ├── product-01.jpg
+│   │   ├── product-02.jpg
+│   │   └── product-03.jpg
+│   │
+│   └── blog/
+│       ├── first-appointment.jpg
+│       ├── not-a-nail-person.jpg
+│       ├── vanity-kit.jpg
+│       ├── nail-care.jpg
+│       └── nail-art-guide.jpg
+│
+├── favicon.svg
+└── _redirects
